@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  vertical_agent:
+    build: .
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data  # Persist uploaded PDFs and Vector Store
